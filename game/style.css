@@ -1,0 +1,210 @@
+/* Alphabet Ashes — flat ember theme: charcoal, ash grey, and fire amber.
+   Flat colours only, so the game stays readable at a glance and the
+   screenshots stay small. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #1c1714;
+  color: #f5ead9;
+  font-family: Georgia, 'Times New Roman', serif;
+  min-height: 100vh;
+}
+
+.wrap {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 28px 24px 48px;
+}
+
+.screen { text-align: center; }
+
+.kicker {
+  letter-spacing: 0.22em;
+  font-size: 13px;
+  color: #ffb347;
+  margin: 6px 0 4px;
+  font-family: Verdana, sans-serif;
+}
+
+h1 {
+  font-size: 56px;
+  margin: 4px 0 10px;
+  color: #ffd9a0;
+}
+
+.tagline {
+  font-size: 19px;
+  color: #e8dcc8;
+  margin: 8px 0 22px;
+}
+
+.howto {
+  text-align: left;
+  background: #2a211b;
+  border: 2px solid #6b4a2a;
+  border-radius: 12px;
+  padding: 18px 26px;
+  margin: 0 auto 22px;
+  max-width: 680px;
+}
+
+.howto h2 {
+  margin: 2px 0 10px;
+  color: #ffb347;
+  font-size: 22px;
+}
+
+.howto ol { margin: 0; padding-left: 22px; }
+.howto li { margin: 9px 0; line-height: 1.45; font-size: 16px; }
+.controls { font-size: 15px; line-height: 1.45; }
+.twist {
+  border-top: 1px solid #6b4a2a;
+  padding-top: 10px;
+  font-size: 16px;
+  color: #ffd9a0;
+}
+
+.big-btn {
+  font-family: Verdana, sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  background: #e86a17;
+  color: #fff7ec;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 34px;
+  cursor: pointer;
+}
+.big-btn:hover { background: #f07d2e; }
+
+.fine { font-size: 13px; color: #b9a98f; margin-top: 14px; }
+
+/* ---- play screen ---- */
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  font-family: Verdana, sans-serif;
+  font-size: 17px;
+  font-weight: bold;
+  color: #ffd9a0;
+  border-bottom: 2px solid #6b4a2a;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.burn-label {
+  font-family: Verdana, sans-serif;
+  font-size: 17px;
+  font-weight: bold;
+  color: #ff8c42;
+  margin: 10px 0 12px;
+}
+
+.alphabet {
+  display: grid;
+  grid-template-columns: repeat(13, 1fr);
+  gap: 7px;
+  max-width: 720px;
+  margin: 0 auto 18px;
+}
+
+.tile {
+  font-family: Verdana, sans-serif;
+  font-size: 19px;
+  font-weight: bold;
+  padding: 11px 0;
+  border-radius: 8px;
+  border: 2px solid #6b4a2a;
+  background: #2a211b;
+  color: #f5ead9;
+  cursor: pointer;
+}
+.tile:hover { border-color: #ffb347; }
+
+.tile.next-burn {
+  background: #e86a17;
+  border-color: #ffb347;
+  color: #fff7ec;
+  font-size: 15px;
+}
+
+.tile.burned {
+  background: #171310;
+  border-color: #3a312b;
+  color: #6f6258;
+  text-decoration: line-through;
+  cursor: default;
+}
+
+.current-word {
+  font-size: 42px;
+  font-weight: bold;
+  letter-spacing: 0.14em;
+  color: #ffd9a0;
+  min-height: 58px;
+  margin: 6px 0 4px;
+}
+
+.message {
+  font-family: Verdana, sans-serif;
+  font-size: 16px;
+  min-height: 24px;
+  margin: 4px 0 14px;
+  color: #e8dcc8;
+}
+.message.good { color: #8fd694; }
+.message.bad { color: #ff7b6b; }
+
+.actions { margin-bottom: 20px; }
+.actions button {
+  font-family: Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  background: #3d2f24;
+  color: #f5ead9;
+  border: 2px solid #6b4a2a;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin: 0 6px;
+  cursor: pointer;
+}
+.actions button:hover { border-color: #ffb347; }
+.actions button:first-child { background: #e86a17; border-color: #e86a17; color: #fff7ec; }
+
+.history-title {
+  font-size: 18px;
+  color: #ffb347;
+  margin: 8px 0 6px;
+}
+.history {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 420px;
+  text-align: left;
+  font-family: Verdana, sans-serif;
+  font-size: 15px;
+}
+.history li {
+  padding: 5px 10px;
+  border-bottom: 1px solid #3a312b;
+  color: #e8dcc8;
+}
+
+/* ---- end screen ---- */
+
+.end-score {
+  font-size: 48px;
+  font-weight: bold;
+  color: #ffd9a0;
+  margin: 10px 0 4px;
+}
+.end-title {
+  font-size: 26px;
+  color: #ff8c42;
+  margin: 6px 0 18px;
+}
+.end-line { font-size: 18px; margin: 6px 0; }

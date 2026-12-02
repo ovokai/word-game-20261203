@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alphabet Ashes — a word game where the letters burn</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+
+  <!-- Start screen: title, the twist, and how to play. -->
+  <section id="screen-start" class="screen">
+    <p class="kicker">A WORD GAME WHERE THE LETTERS BURN</p>
+    <h1>Alphabet Ashes</h1>
+    <p class="tagline">The alphabet is on fire. Spell words from the letters still alive — before they turn to ash.</p>
+
+    <div class="howto">
+      <h2>How to play</h2>
+      <ol>
+        <li><strong>The alphabet burns.</strong> Every round one letter burns to ash and can never be used again. 12 rounds, 26 letters — 14 survive.</li>
+        <li><strong>Spell one word per round.</strong> Type a real word of 3–8 letters using only the living letters. Keyboard or click the letter tiles.</li>
+        <li><strong>Play the burning letter.</strong> The letter marked NEXT TO BURN is worth <strong>double points</strong> if you use it now, before it is gone forever.</li>
+        <li><strong>Score.</strong> Rare letters pay more (Q and Z are worth 10); long words earn a bonus. Pass a round with Skip if you are stuck — but the fire does not wait.</li>
+      </ol>
+      <p class="controls"><strong>Controls:</strong> type letters on your keyboard, Backspace to erase, Enter to play your word — or click the tiles and the buttons below.</p>
+      <p class="twist">The twist: every word you play spends letters that will never come back. The best word is the one you play <em>before</em> its letters burn.</p>
+    </div>
+
+    <button id="btn-start" class="big-btn" type="button">Light the fire — Start</button>
+    <p class="fine">No install, no network, no account. One game takes about three minutes.</p>
+  </section>
+
+  <!-- Play screen: alphabet, word, feedback, history. -->
+  <section id="screen-play" class="screen" hidden>
+    <header class="hud">
+      <span id="hud-round">Round 1 / 12</span>
+      <span id="hud-score">Score: 0</span>
+      <span id="hud-alive">26 letters alive</span>
+    </header>
+
+    <p id="burn-label" class="burn-label"></p>
+    <div id="alphabet" class="alphabet" aria-label="The alphabet"></div>
+
+    <div id="current-word" class="current-word">— type a word —</div>
+    <p id="message" class="message"></p>
+
+    <div class="actions">
+      <button id="btn-submit" type="button">Play word (Enter)</button>
+      <button id="btn-clear" type="button">Clear</button>
+      <button id="btn-skip" type="button">Skip round</button>
+    </div>
+
+    <h2 class="history-title">Words played</h2>
+    <ul id="history" class="history"></ul>
+  </section>
+
+  <!-- End screen: final score and rank. -->
+  <section id="screen-end" class="screen" hidden>
+    <p class="kicker">THE FIRE IS OUT</p>
+    <h1>Final score</h1>
+    <p id="end-score" class="end-score">0 points</p>
+    <p id="end-title" class="end-title"></p>
+    <p id="end-best" class="end-line"></p>
+    <p id="end-alive" class="end-line"></p>
+    <p id="end-rounds" class="end-line"></p>
+    <p class="tagline">Every game burns a different alphabet. Play again and the fire falls elsewhere.</p>
+    <button id="btn-again" class="big-btn" type="button">Play again</button>
+  </section>
+
+</main>
+<script src="src/words.js"></script>
+<script src="src/game.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
